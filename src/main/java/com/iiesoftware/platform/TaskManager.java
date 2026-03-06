@@ -1,4 +1,4 @@
-package platform;
+package com.iiesoftware.platform;
 
 import java.io.File;
 import java.io.FileWriter;

@@ -1,4 +1,4 @@
-package platform;
+package com.iiesoftware.platform;
 
 import java.io.IOException;
 import java.io.File;
@@ -28,7 +28,7 @@ public class Platform {
                 DockerRunner runner = new DockerRunner();
 
                 String algoPath = new File("algorithms/" + algo).getAbsolutePath();
-                String inputPath = new File("datasets/" + data + "/input").getAbsolutePath();
+                String inputPath = new File("datasets/" + data).getAbsolutePath();
                 String outputPath = new File("tasks/" + taskId + "/result").getAbsolutePath();
 
                 int code = runner.runTask("algo-runner:1.0", algoPath, inputPath, outputPath, "main.py");

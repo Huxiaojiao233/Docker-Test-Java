@@ -1,4 +1,4 @@
-package platform;
+package com.iiesoftware.platform;
 
 import com.github.dockerjava.api.DockerClient;
 import com.github.dockerjava.api.model.Frame;
